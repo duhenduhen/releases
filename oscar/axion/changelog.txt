@@ -42,3 +42,12 @@ set fcm level to 7
 properties clean ups
 enable wifi optimized power management
 revert perf hwui flag
+
+[01-10-2026]
+synced with latest sources (AxionOS 2.8)
+switch to decommonised trees + revert some changes
+merge kernel with lineageos sm8350 changes
+shut up some kernel logs
+bump ksun to 3.4.0
+bump susfs to 2.3.0
+introduce flashlight strength
