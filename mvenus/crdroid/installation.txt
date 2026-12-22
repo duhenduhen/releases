@@ -1,0 +1,13 @@
+- make sure you on the latest chinese stock
+
+1. flash crdroid recovery (do not try to flash with orangefox please):
+"fastboot flash recovery"
+2. after flashing, reboot to recovery
+3. connect device to computer
+4. format data (ignore if recovery complains about metadata type)
+5. select apply update > install using adb
+6. connect device to computer and type the following command by replacing with the filename of the zip:
+"adb sideload ***.zip"
+7. after flash completed, recovery will ask to reboot to recovery if in case u need to flash any other zips like magisk, gapps etc. proceed accordingly
+8. format data once again after everything completed
+9. congratulations you are amazing! boot into the rom and enjoy =)

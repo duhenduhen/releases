@@ -1,0 +1,2 @@
+- udfps with screen off/dt2w are a bit buggy
+- report bugs with proper logs if you find any????
